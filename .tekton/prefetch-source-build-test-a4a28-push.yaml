@@ -288,7 +288,7 @@ spec:
         - name: name
           value: source-build
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-source-build:0.4.0@sha256:4bf43989ebb2871b971529404e4d663698bc62ba1c70da7e60861acdcf3cc4b0
+          value: quay.io/mkosiarc_rhtap/source-build-task@sha256:bafe017177a71185e799a3c81c3d4e009430de0ea139a0b0e0b5380d8f182e5e
         - name: kind
           value: task
         resolver: bundles
