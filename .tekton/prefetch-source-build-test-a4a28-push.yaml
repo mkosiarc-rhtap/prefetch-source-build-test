@@ -28,7 +28,7 @@ spec:
   - name: build-source-image
     value: "true"
   - name: hermetic
-    value: "true"
+    value: "false"
   - name: prefetch-input
     value: '[{"type":"pip","path":"."},{"type":"pip","path":"extra"},{"type":"gomod","path":"."}]'
   pipelineSpec:
