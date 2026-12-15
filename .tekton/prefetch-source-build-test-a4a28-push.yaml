@@ -30,7 +30,7 @@ spec:
   - name: hermetic
     value: "false"
   - name: prefetch-input
-    value: '[{"type":"pip","path":"."},{"type":"pip","path":"extra"},{"type":"gomod","path":"."}]'
+    value: '[{"type":"pip","path":".","binary":{"py_version":311}},{"type":"pip","path":"extra","binary":{"py_version":311}},{"type":"gomod","path":"."}]'
   pipelineSpec:
     description: |
       This pipeline is ideal for building container images from a Containerfile while reducing network traffic.

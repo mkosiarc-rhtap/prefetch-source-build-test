@@ -1,1 +1,12 @@
+# Pinned with `uv pip compile --python-version 3.11` so Konflux/Hermeto
+# prefetches every transitive dependency, not just requests itself.
+certifi==2026.11.20
+    # via requests
+charset-normalizer==3.5.3
+    # via requests
+idna==3.22
+    # via requests
 requests==2.32.3
+    # via -r requirements.txt
+urllib3==2.8.1
+    # via requests

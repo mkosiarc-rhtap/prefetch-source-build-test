@@ -11,6 +11,6 @@ COPY extra/requirements.txt ./extra/requirements.txt
 COPY app.py ./app.py
 COPY extra ./extra
 
-RUN python3 -m pip install --no-cache-dir -r requirements.txt -r extra/requirements.txt
+RUN python3 -m pip install --no-cache-dir --only-binary=:all: -r requirements.txt -r extra/requirements.txt
 
 CMD ["python3", "app.py"]
